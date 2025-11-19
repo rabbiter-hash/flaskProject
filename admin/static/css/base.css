@@ -1,0 +1,19 @@
+
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #222;
+
+    /*  间隔空隙  */
+    --gap-sm: 8px;
+    --gap-md: 10px;
+    --gap-lg: 15px;
+    --gap-mg: 18px;
+
+}
